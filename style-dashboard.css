@@ -1,0 +1,9 @@
+/* * Project AXON: Dashboard Styles
+ * File: style-dashboard.css 
+ */
+
+/* 1. Base Structure and Background Color */
+body {
+    /* Soft background color integrating with indigo/gray theme */
+    background-color: #eef4f9; 
+}
