@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project AXON | AI Knowledge and Operations Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styleh.css"> 
+</head>
+<body class="text-gray-800 font-sans min-h-screen flex flex-col">
+
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-indigo-700">Project AXON</span>
+                </div>
+                
+                <div class="hidden md:flex md:space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium border-b-2 border-indigo-600 transition duration-150">Home</a>
+                    <a href="data_upload.html" class="nav-link text-gray-500 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Ingestion Portal</a> 
+                    <a href="results.html" class="nav-link text-gray-500 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Retrieval Portal</a>
+                </div>
+
+                <div class="relative">
+                    <button id="profile-toggle" class="max-w-xs bg-gray-100 rounded-full flex items-center text-sm focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 p-1" aria-expanded="false" aria-haspopup="true">
+                        <span class="sr-only">Open user menu</span>
+                        <svg class="h-8 w-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </button>
+
+                    <div id="profile-menu-dropdown" class="profile-menu absolute right-0 mt-2 w-48 rounded-md shadow-lg py-1 bg-white ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" aria-orientation="vertical" aria-labelledby="profile-toggle">
+                        <a href="login.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Login</a>
+                        <a href="signup.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Sign Up</a>
+                    </div>
+                </div>
+                
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow">
+        
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8 text-center bg-gray-50">
+            <h1 class="text-5xl font-extrabold text-gray-900 leading-tight mb-4">
+                Unlock the Full Value of DHE Data
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-10">
+                Project AXON transforms the massive DHE data archive into a dynamic, strategic asset, providing instant, verifiable answers in natural language.
+            </p>
+
+            <div class="flex justify-center space-x-4">
+                <a href="data_upload.html" class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 shadow-lg transition duration-150">
+                    Start Ingestion
+                </a>
+                <a href="results.html" class="px-8 py-3 border border-indigo-600 text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-indigo-50 transition duration-150">
+                    Try Retrieval
+                </a>
+            </div>
+
+            <div class="mt-16 bg-white p-6 rounded-xl shadow-2xl border border-gray-100">
+                <p class="text-gray-400 mb-4 italic">Simulated Search Interface</p>
+                <div class="flex items-center border border-gray-300 rounded-lg p-3">
+                    <svg class="h-5 w-5 text-gray-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    <input type="text" id="simulated-search-input" placeholder="Ask a complex question..." class="flex-grow focus:outline-none text-gray-800 placeholder-gray-400" disabled>
+                </div>
+            </div>
+        </div>
+
+        <section id="about" class="bg-white py-16 border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">About Project AXON</h2>
+                    <p class="mt-2 text-lg text-gray-600">The definitive source of truth.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-100">
+                        <svg class="h-8 w-8 text-indigo-600 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.047A12.003 12.003 0 0012 21a12.003 12.003 0 008.618-3.047z"></path></svg>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Verifiable Intelligence</h3>
+                        <p class="text-gray-600 text-sm">Every answer provided by AXON is traced back to its original source document with a single click, ensuring trust and auditability.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-100">
+                        <svg class="h-8 w-8 text-indigo-600 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Hybrid Speed & Power</h3>
+                        <p class="text-gray-600 text-sm">Combines high-speed, rule-based data extraction with targeted AI analysis for both performance and deep, nuanced intelligence.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-100">
+                        <svg class="h-8 w-8 text-indigo-600 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h.01M12 15h.01M16 15h.01M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Natural Language Access</h3>
+                        <p class="text-gray-600 text-sm">Ask complex analytical questions or simple factual queries using plain language, not complex database commands.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-100 border-t border-gray-200 mt-auto">
+        <div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            &copy; 2025 Project AXON. Built for DHE Operations.
+        </div>
+    </footer>
+
+
+    <script>
+        // --- AUTHENTICATION SIMULATION ---
+        // Checks local storage for the login flag. Default is false.
+        const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true'; 
+        const LOGIN_PAGE = 'login.html';
+
+        // --- 1. Navigation and Profile Toggle Logic ---
+        const profileToggle = document.getElementById('profile-toggle');
+        const profileMenu = document.getElementById('profile-menu-dropdown');
+        const searchInput = document.getElementById('simulated-search-input');
+        
+        // --- RESTRICTED NAVIGATION HANDLER ---
+        // Selects all links pointing to the restricted pages based on their href attribute
+        const restrictedLinks = document.querySelectorAll('a[href="data_upload.html"], a[href="results.html"]');
+
+        restrictedLinks.forEach(link => {
+            link.addEventListener('click', (event) => {
+                if (!isLoggedIn) {
+                    event.preventDefault(); // Stop default navigation
+                    alert("You must be logged in to access the AXON Portals.");
+                    window.location.href = LOGIN_PAGE; // Redirect to login
+                }
+                // If isLoggedIn is true, the default navigation proceeds
+            });
+        });
+
+        // --- Profile Toggle Logic ---
+        profileToggle.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const isExpanded = profileToggle.getAttribute('aria-expanded') === 'true';
+            
+            if (isExpanded) {
+                profileToggle.setAttribute('aria-expanded', 'false');
+                profileMenu.classList.remove('active');
+            } else {
+                profileToggle.setAttribute('aria-expanded', 'true');
+                profileMenu.classList.add('active');
+            }
+        });
+
+        // Close menu if user clicks outside
+        document.addEventListener('click', (event) => {
+            if (!profileToggle.contains(event.target) && !profileMenu.contains(event.target)) {
+                profileToggle.setAttribute('aria-expanded', 'false');
+                profileMenu.classList.remove('active');
+            }
+        });
+
+        // --- 2. Simulated Typing Loop Logic ---
+        const queries = [
+            "Summarize the key differences between the 2020 and 2024 policies on university autonomy.",
+            "What is the budget allocated for Scheme X, and which departments manage it?",
+            "Find other documents that discuss teacher training in a financial context.",
+            "What are the key financial recommendations from the 'NEP 2020 Implementation Report'?"
+        ];
+        
+        const TYPING_SPEED = 50;
+        const PAUSE_DURATION = 2000;
+        
+        let queryIndex = 0;
+
+        function typeQuery(query, index) {
+            if (index < query.length) {
+                searchInput.value += query.charAt(index);
+                setTimeout(() => typeQuery(query, index + 1), TYPING_SPEED);
+            } else {
+                setTimeout(eraseQuery, PAUSE_DURATION);
+            }
+        }
+
+        function eraseQuery() {
+            let currentText = searchInput.value;
+            if (currentText.length > 0) {
+                searchInput.value = currentText.substring(0, currentText.length - 1);
+                setTimeout(eraseQuery, TYPING_SPEED / 2.5); 
+            } else {
+                queryIndex = (queryIndex + 1) % queries.length;
+                setTimeout(startTyping, 500); 
+            }
+        }
+
+        function startTyping() {
+            searchInput.placeholder = ""; 
+            const currentQuery = queries[queryIndex];
+            typeQuery(currentQuery, 0);
+        }
+
+        document.addEventListener('DOMContentLoaded', startTyping);
+    </script>
+</body>
+</html>

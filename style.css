@@ -1,0 +1,56 @@
+/*
+ * Project AXON: Data Ingestion Portal Styles
+ * File: style.css
+ * --------------------------------------------
+ * NOTE: Tailwind CSS utilities should be included via CDN or build process
+ * to enable classes like bg-indigo-600, p-8, etc.
+ */
+
+/* 1. Base Structure & Tailwind Reset Helpers */
+body {
+    /* Set font-family if not using Tailwind's default */
+    font-family: 'Inter', sans-serif;
+    
+    /* UPDATED: Soft Blue-Gray background color for better integration */
+    background-color: #eef4f9; /* A custom, gentle background color */
+}
+
+/* The main container in HTML should retain 'bg-white' for contrast against this new body color. */
+
+/* Ensure the drop zone has visual feedback when an item is dragged over it */
+#drop-zone.drag-over {
+    border-color: #4f46e5; /* Tailwind indigo-600 */
+    background-color: #e0e7ff; /* A slightly darker indigo-100 on hover */
+    box-shadow: 0 0 0 4px #c7d2fe; /* Tailwind indigo-300 ring */
+}
+
+/* 2. Custom Spinner Animation */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.spinner {
+    display: inline-block;
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 3px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* 3. Button Focus/Disabled States (Overriding Tailwind for consistency) */
+#start-ingestion-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* 4. Progress Bar Transition (Ensures smooth width changes in JS) */
+#progress-bar {
+    transition: width 0.5s ease-out, background-color 0.5s ease-in;
+}
+
+/* 5. Hide the default file input text */
+#file-input {
+    display: none;
+}

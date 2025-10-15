@@ -1,0 +1,56 @@
+/* * Project AXON: Retrieval Portal Styles
+ * File: style-results.css
+ */
+
+/* 1. Base Structure and Integrated Background */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Soft background color integrating with indigo/gray theme */
+    background-color: #eef4fff8; 
+    /* The h-screen class in HTML requires the base body to support full height */
+}
+
+/* 2. Scrollbar Styling (For chat history area) */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #c0c0c0;
+    border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* 3. Citation Link Style */
+.citation {
+    /* Styles the clickable [1], [2] links in the answer synthesis */
+    color: #4f46e5; /* Indigo-600 */
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0 4px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.citation:hover {
+    background-color: #e0e7ff; /* Indigo-100 */
+}
+
+/* 4. Highlight Effect for Source Chunks (Critical for Verifiability Demo) */
+.source-chunk {
+    border-color: #d1d5db; /* Gray-300 */
+    background-color: #f9fafb; /* Gray-50 */
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* The ACTIVE state, triggered by JavaScript when a citation is clicked */
+.source-chunk.is-active {
+    border-color: #8b5cf6; /* Violet-500 (Stronger color than Indigo for highlight) */
+    background-color: #f5f3ff; /* Violet-50 */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+    transform: scale(1.01);
+}
